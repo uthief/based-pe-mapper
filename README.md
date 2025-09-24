@@ -1,0 +1,1 @@
+reads a pe from disk, uses a driver to allocate and write the image into a target process, drops a small shellcode stub that performs relocations, resolves imports, runs tls callbacks and calls the dll entry point, then waits for the stub to flip a flag
